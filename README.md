@@ -2,6 +2,9 @@
 
 **Public Policy Researcher · Policy Analytics · Data Storytelling**
 
+[![The LokLens](https://img.shields.io/badge/Website-The%20LokLens-8c3839)](https://theloklens.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manasa%20Moily-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manasa-moily/)
+
 Founder of **[The LokLens](https://theloklens.github.io/)** — an independent initiative transforming complex public policy issues into accessible, evidence-based insights through research, statistics, and data visualization.
 
 ---
