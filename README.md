@@ -2,14 +2,14 @@
 
 **Public Policy Researcher · Policy Analytics · Data Storytelling**
 
-Founder of **[The LokLens](https://manasa-m-23.github.io/TheLokLens.github.io/)** — an independent initiative transforming complex public policy issues into accessible, evidence-based insights through research, statistics, and data visualization.
+Founder of **[The LokLens](https://theloklens.github.io/)** — an independent initiative transforming complex public policy issues into accessible, evidence-based insights through research, statistics, and data visualization.
 
 ---
 
 ## Focus Areas
 
-- **Public Policy & Governance Analysis:** Education reform (NEP 2020), parliamentary representation & delimitation, climate adaptation, and technology/cybersecurity policy.
-- **Quantitative Methods:** Survey scale reliability (Cronbach's alpha), non-parametric & hypothesis testing (Mann–Whitney U, Spearman, Pearson, ANOVA, Chi-square, Monte Carlo simulations), regression modeling, and composite index design.
+- **Public Policy & Governance Analysis:** Education reform (NEP 2020), parliamentary representation & delimitation, climate & carbon policy, and technology/cybersecurity governance.
+- **Quantitative Methods:** Survey scale reliability (Cronbach's alpha), non-parametric & hypothesis testing (Mann–Whitney U, Spearman, Pearson, ANOVA, Chi-square, Monte Carlo simulations), PCA & K-Means clustering, regression modeling, and composite index design.
 - **Data Storytelling:** Turning raw government and survey datasets into clear, citizen-facing visual narratives and policy briefs.
 
 ---
@@ -19,10 +19,11 @@ Founder of **[The LokLens](https://manasa-m-23.github.io/TheLokLens.github.io/)*
 | Project | Focus | Highlights |
 | :--- | :--- | :--- |
 | [**Evaluating CCE under NEP 2020**](https://github.com/manasa-m-23/CCE-NEP-2020-Policy-Analysis) | Education Policy | Quantitative survey study (`n = 56`) examining administrative burden, teaching quality, and student learning indicators in Mangaluru |
+| [**Carbon Emissions & Economic Growth in India (1950–2022)**](https://github.com/manasa-m-23/India-Carbon-Emissions-Analysis) | Climate & Economic Policy (Capstone) | Unsupervised ML analysis (PCA + K-Means) of 73 years of Our World in Data emissions alongside India's population and GDP |
 | [**Delimitation in India**](https://github.com/manasa-m-23/Delimitation-India-Data-Story) | Demographic & Federal Policy | Analysis of Indian population growth (1950–2026), Lok Sabha seat distribution (`r = 0.981`), and a state-wise Representation Index |
 | [**India's Heatwave Crisis (2011–2021)**](https://github.com/manasa-m-23/Heatwave-Data_Stories) | Climate & Public Health | State-wise heatwave exposure quartiles, mortality analysis, and Heat Action Plan policy recommendations |
 | [**Cybersecurity Risk Assessment**](https://github.com/manasa-m-23/Cybersecurity-Risk-Assessment) | Tech & Cyber Policy | EDA, statistical hypothesis testing, ML regression comparison, and a composite Cybersecurity Risk Index across 3,000 incidents |
-| [**The LokLens Website**](https://github.com/manasa-m-23/TheLokLens.github.io) | Policy Publication Platform | Web portal for policy briefs, visual data stories, and the Policy Analytics Lab |
+| [**The LokLens Website**](https://theloklens.github.io/) | Policy Publication Platform | Web portal for policy briefs, visual data stories, and the Policy Analytics Lab |
 
 ---
 
